@@ -1,0 +1,8 @@
+<resources>
+    <string name="folders">Pastas do Linux</string>
+    <string name="instructions">Abra Arquivos e selecione Pastas do Linux na barra lateral. Escolha as pastas nas configurações de compartilhamento da instância no Linux. Por padrão, o acesso é somente leitura. Com acesso completo, alterações e exclusões afetam os arquivos do Linux.</string>
+    <string name="target">Feito para o Bliss OS 16.9.7. Pode não funcionar em outras versões.</string>
+    <string name="open">Explorar pastas</string>
+    <string name="status">Conectado · %1$d pastas compartilhadas</string>
+    <string name="offline">Aguardando o player. Confira as pastas compartilhadas e reinicie a instância.</string>
+</resources>

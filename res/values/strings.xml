@@ -1,0 +1,8 @@
+<resources>
+    <string name="folders">Linux folders</string>
+    <string name="instructions">Open Files and select Linux folders in the sidebar. Choose folders in the instance sharing settings on Linux. Folders start read-only. With full access, changes and deletions affect the Linux files.</string>
+    <string name="target">Built for Bliss OS 16.9.7. Other builds may be incompatible.</string>
+    <string name="open">Browse folders</string>
+    <string name="status">Connected · %1$d shared folders</string>
+    <string name="offline">Waiting for the player. Check sharing settings and restart this instance.</string>
+</resources>
